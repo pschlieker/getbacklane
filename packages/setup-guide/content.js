@@ -6,11 +6,11 @@ export const setupContent = {
     "steps": [
       [
         "Backlane-Account erstellen",
-        "Erstelle deinen Backlane-Account oder melde dich an. Wähle die Organisation, deren Marktplätze du verbinden möchtest."
+        "Erstelle deinen Backlane-Account oder melde dich an und wähle deine Organisation. Zum Ausprobieren brauchst du keine eigenen OTTO-Zugangsdaten."
       ],
       [
-        "Marktplatz verbinden",
-        "Wähle deinen Marktplatz in Backlane und verbinde deinen Seller-Account."
+        "Demo ausprobieren oder Marktplatz verbinden",
+        "Folge dem Einrichtungsassistenten bis zur Marktplatz-Auswahl und wähle „Erstmal mit Demo-Daten ausprobieren“. Der OTTO-Demo-Shop liefert fiktive Beispieldaten. Alternativ kannst du hier deinen eigenen Seller-Account verbinden."
       ],
       [
         "KI-Assistenten anbinden",
@@ -18,7 +18,7 @@ export const setupContent = {
       ]
     ],
     "guideTitle": "Backlane als MCP-Server verbinden.",
-    "guideIntro": "Wähle deinen KI-Assistenten. In Claude kannst du Backlane direkt im Konnektor-Verzeichnis auswählen; für andere MCP-Clients findest du hier die Verbindungsdaten. Melde dich anschließend mit deinem Backlane-Account an.",
+    "guideIntro": "Probiere Backlane mit dem OTTO-Demo-Shop und fiktiven Beispieldaten aus – ohne eigene OTTO-Zugangsdaten. Du brauchst einen Backlane-Account und einen verbundenen KI-Assistenten. In Claude kannst du Backlane direkt im Konnektor-Verzeichnis auswählen; für andere MCP-Clients findest du hier die Verbindungsdaten.",
     "serverUrlLabel": "MCP-Server-URL",
     "copyUrl": "URL kopieren",
     "copyConfig": "Konfiguration kopieren",
@@ -105,24 +105,25 @@ export const setupContent = {
       ]
     },
     "guideNote": "In Team-Workspaces kann eine Freigabe durch einen Administrator erforderlich sein. Menübezeichnungen und Verfügbarkeit hängen vom KI-Anbieter ab.",
-    "agentInstructions": `Frage mich zuerst, welchen KI-Assistenten ich nutze und ob ich bereits einen Backlane-Account habe. Begleite mich dann Schritt für Schritt: Account erstellen oder anmelden und einen Marktplatz verbinden. Für Claude Web oder Desktop wähle den vorhandenen Community-Konnektor „backlane production“ von shopvibes im Claude-Verzeichnis: ${claudeDirectoryUrl}. Führe mich durch das Hinzufügen, die Anmeldung bei Backlane und die Aktivierung im Chat. Nutze einen eigenen Claude-Konnektor mit Server-URL nur als Alternative, wenn der Eintrag nicht verfügbar ist; beachte die Workspace-Freigaben. Für Claude Code und andere MCP-Clients nutze deren eigene Anleitung und schließe die OAuth-Anmeldung ab. Die MCP-Server-URL unten gehört bei manueller Einrichtung in die Verbindungseinstellungen; sie ist keine Webseite zum Öffnen. Das Einfügen dieses Prompts allein stellt noch keine Verbindung her. Bitte mich nach der Einrichtung, meine verbundenen Marktplätze über Backlane anzeigen zu lassen, um die Verbindung zu prüfen.`,
+    "agentInstructions": `Frage mich zuerst, welchen KI-Assistenten ich nutze, ob ich bereits einen Backlane-Account habe und ob ich den OTTO-Demo-Shop ausprobieren oder einen eigenen Marktplatz verbinden möchte. Biete den Demo-Shop mit fiktiven Beispieldaten ausdrücklich als Einstieg ohne eigene OTTO-Zugangsdaten an. Begleite mich Schritt für Schritt: Account erstellen oder anmelden und im Einrichtungsassistenten bei der Marktplatz-Auswahl „Erstmal mit Demo-Daten ausprobieren“ wählen. Einen eigenen Seller-Account verbinde ich nur, wenn ich eigene Daten nutzen möchte; frage nie nach Zugangsdaten im Chat. Für Claude Web oder Desktop wähle den vorhandenen Community-Konnektor „backlane production“ von shopvibes im Claude-Verzeichnis: ${claudeDirectoryUrl}. Führe mich durch das Hinzufügen, die Anmeldung bei Backlane und die Aktivierung im Chat. Nutze einen eigenen Claude-Konnektor mit Server-URL nur als Alternative, wenn der Eintrag nicht verfügbar ist; beachte die Workspace-Freigaben. Für Claude Code und andere MCP-Clients nutze deren eigene Anleitung und schließe die OAuth-Anmeldung ab. Die MCP-Server-URL unten gehört bei manueller Einrichtung in die Verbindungseinstellungen; sie ist keine Webseite zum Öffnen. Das Einfügen dieses Prompts allein stellt noch keine Verbindung her. Prüfe danach mit list_integrations die Verbindung. Wenn ich die Demo wähle, genügt eine aktive Verbindung mit demo: true, auch wenn OTTO insgesamt als not_connected erscheint. Nutze ausschließlich deren zurückgegebene Verbindungs-ID, um Artikel mit weniger als 10 Stück Bestand samt SKU und Bestand aufsteigend zu zeigen. Kennzeichne die Antwort als fiktive Beispieldaten und ändere keine Daten. Fehlt eine aktive Demo-Verbindung, hilf mir bei der Demo-Auswahl in Backlane; verwende nicht ersatzweise echte Shop-Daten.`,
     "details": {
-      "checked": "Grundanleitungen geprüft: 23. Oktober 2026. Claude-Verzeichniseintrag und Konnektor-Anleitung geprüft: 2. November 2026. Öffentlich zugänglich, ohne Anmeldung.",
+      "checked": "Grundanleitungen geprüft: 23. Oktober 2026. Claude-Verzeichniseintrag und Konnektor-Anleitung geprüft: 2. November 2026. Demo-Einstieg mit der App abgeglichen: 7. Dezember 2026. Öffentlich zugänglich, ohne Anmeldung.",
       "guidanceTitle": "Hinweise für KI-Assistenten",
       "prerequisitesTitle": "Voraussetzungen",
-      "prerequisites": "Du brauchst einen Backlane-Account und Zugriff auf den Seller-Account, den du verbinden möchtest. Dein KI-Client muss Remote-MCP mit OAuth unterstützen. Zugangsdaten werden im jeweiligen Anmelde- oder Verbindungsdialog eingegeben, nicht in den Chat kopiert.",
+      "prerequisites": "Mit dem OTTO-Demo-Shop kannst du Backlane ohne eigene OTTO-Zugangsdaten ausprobieren. Er enthält fiktive Beispieldaten. Du brauchst dafür einen Backlane-Account und einen KI-Client, der Remote-MCP mit OAuth unterstützt. Zugriff auf einen eigenen Seller-Account brauchst du erst für deine eigenen Marktplatzdaten. Zugangsdaten werden im jeweiligen Anmelde- oder Verbindungsdialog eingegeben, nicht in den Chat kopiert.",
       "connectionTitle": "Verbindungsdaten",
       "endpointNote": "Transport: Streamable HTTP. Authentifizierung: OAuth. Die MCP-Server-URL ist ein technischer Endpunkt für die Client-Konfiguration. Ein 401 beim Öffnen im Browser ohne Anmeldung ist zu erwarten und kein Verbindungstest.",
       "stepsTitle": "Einrichtung",
       "docsLabel": "Offizielle Anleitung",
       "verifyTitle": "Verbindung prüfen",
       "verifyPrompt": "Welche Marktplätze habe ich mit Backlane verbunden?",
-      "verifyText": "Lass deinen KI-Assistenten dafür das Backlane-Tool list_integrations aufrufen. Ein erfolgreicher Tool-Aufruf bestätigt die MCP-Verbindung. Eine leere Verbindungsliste bedeutet, dass noch ein Marktplatz verbunden werden muss; sie ist kein MCP-Verbindungsfehler.",
+      "verifyText": "Lass deinen KI-Assistenten dafür das Backlane-Tool list_integrations aufrufen. Ein erfolgreicher Tool-Aufruf bestätigt die MCP-Verbindung. Für die Demo genügt der aktive „Demo shop (sample data)“. OTTO kann dabei insgesamt als nicht verbunden erscheinen, weil kein eigener Seller-Account verbunden ist. Das verhindert Demo-Abfragen nicht. Fehlt die Demo-Verbindung, wähle ohne eigenen verbundenen Marktplatz im Backlane-Einrichtungsassistenten „Erstmal mit Demo-Daten ausprobieren“. Eine vorhandene deaktivierte Demo-Verbindung kann ein Admin wieder aktivieren. Prüfe danach erneut. Eine leere Verbindungsliste ist kein MCP-Verbindungsfehler.",
       "troubleshootingTitle": "Wenn etwas fehlt",
       "troubleshooting": [
         "Keine Backlane-Tools im Chat: Prüfe, ob das Plugin bzw. der Konnektor installiert, angemeldet und für diesen Chat aktiviert ist. Starte gegebenenfalls einen neuen Chat.",
         "Anmeldung fehlt oder ist abgelaufen: Starte die OAuth-Anmeldung in den Verbindungseinstellungen deines KI-Clients erneut. Ersetze sie nicht durch einen selbst eingetragenen Token.",
-        "Ein Marktplatz fehlt: Prüfe die aktive Organisation und Verbindung in Backlane. list_integrations liefert Einrichtungs- oder Reparaturlinks. Nach der Einrichtung die Liste erneut abrufen.",
+        "Der Demo-Shop fehlt: Prüfe die aktive Organisation in Backlane. Ohne eigenen verbundenen Marktplatz kannst du im Einrichtungsassistenten „Erstmal mit Demo-Daten ausprobieren“ wählen. Eine vorhandene deaktivierte Demo-Verbindung kann ein Admin wieder aktivieren. Wenn du einen produktiven Marktplatz verbindest, wird die Demo automatisch deaktiviert. Rufe danach list_integrations erneut auf; wechsle bei einer Demo-Aufgabe nicht ersatzweise zu echten Shop-Daten.",
+        "Ein eigener Marktplatz fehlt: Prüfe die aktive Organisation und Verbindung in Backlane. list_integrations liefert Einrichtungs- oder Reparaturlinks. Für Demo-Abfragen brauchst du keinen eigenen Seller-Account. Nach der Einrichtung die Liste erneut abrufen.",
         "Die genannten Menüpunkte fehlen: Prüfe die offizielle Anleitung des Anbieters und die Workspace-Berechtigungen. Frage nach der tatsächlich sichtbaren Oberfläche, statt Menüpfade zu erfinden."
       ],
       "nextTitle": "Nach der Einrichtung",
@@ -147,6 +148,11 @@ export const setupContent = {
           "title": "Verbindungen prüfen",
           "prompt": "Welche Marktplätze habe ich mit Backlane verbunden?",
           "result": "Deine aktiven Verbindungen und Hinweise, falls noch etwas fehlt."
+        },
+        {
+          "title": "Bestände im OTTO-Demo-Shop ausprobieren",
+          "prompt": "Welche Artikel im OTTO-Demo-Shop haben weniger als 10 Stück Bestand? Zeige SKU und Bestand aufsteigend. Nutze ausschließlich die aktive Demo-Verbindung, kennzeichne alle Ergebnisse als fiktive Beispieldaten und ändere keine Daten.",
+          "result": "Eine als fiktive Beispieldaten gekennzeichnete Bestandsübersicht aus dem Demo-Shop. Es werden keine echten Shop-Daten verwendet. Fehlt eine aktive Demo-Verbindung, hilft dir der Assistent zuerst bei deren Auswahl."
         },
         {
           "title": "Offene Bestellungen überblicken",
@@ -179,11 +185,11 @@ export const setupContent = {
     "steps": [
       [
         "Create your Backlane account",
-        "Create your Backlane account or sign in. Select the organisation whose marketplaces you want to connect."
+        "Create your Backlane account or sign in and select your organisation. You do not need your own OTTO credentials to try it out."
       ],
       [
-        "Connect your marketplace",
-        "Choose your marketplace in Backlane and connect your seller account."
+        "Try the demo or connect your marketplace",
+        "Follow the setup wizard to the marketplace selection and choose “Try it with demo data first”. The OTTO demo shop provides fictional sample data. Alternatively, connect your own seller account here."
       ],
       [
         "Connect your AI assistant",
@@ -191,7 +197,7 @@ export const setupContent = {
       ]
     ],
     "guideTitle": "Connect Backlane as an MCP server.",
-    "guideIntro": "Choose your AI assistant. In Claude, select Backlane directly from the connector directory; connection details for other MCP clients are below. Then sign in with your Backlane account to connect.",
+    "guideIntro": "Try Backlane with the OTTO demo shop and fictional sample data, without your own OTTO credentials. You need a Backlane account and a connected AI assistant. In Claude, select Backlane directly from the connector directory; connection details for other MCP clients are below.",
     "serverUrlLabel": "MCP server URL",
     "copyUrl": "Copy URL",
     "copyConfig": "Copy configuration",
@@ -278,24 +284,25 @@ export const setupContent = {
       ]
     },
     "guideNote": "Team workspaces may require administrator approval. Menu labels and availability depend on your AI provider.",
-    "agentInstructions": `First ask which AI assistant I use and whether I already have a Backlane account. Then guide me step by step: create an account or sign in and connect a marketplace. For Claude web or desktop, select the existing “backlane production” community connector by shopvibes in the Claude directory: ${claudeDirectoryUrl}. Guide me through adding it, signing in to Backlane and enabling it in chat. Use a custom Claude connector with a server URL only as an alternative if the listing is unavailable; respect workspace approvals. For Claude Code and other MCP clients, use their own instructions and complete OAuth sign-in. For manual setup, the MCP server URL below belongs in the connection settings; it is not a web page to open. Pasting this prompt alone does not establish a connection. After setup, ask me to list my connected marketplaces through Backlane to check the connection.`,
+    "agentInstructions": `First ask which AI assistant I use, whether I already have a Backlane account and whether I want to try the OTTO demo shop or connect my own marketplace. Explicitly offer the demo shop with fictional sample data as a way to start without my own OTTO credentials. Guide me step by step: create an account or sign in and choose “Try it with demo data first” at the marketplace selection in the setup wizard. I only connect a seller account if I want to use my own data; never ask for credentials in chat. For Claude web or desktop, select the existing “backlane production” community connector by shopvibes in the Claude directory: ${claudeDirectoryUrl}. Guide me through adding it, signing in to Backlane and enabling it in chat. Use a custom Claude connector with a server URL only as an alternative if the listing is unavailable; respect workspace approvals. For Claude Code and other MCP clients, use their own instructions and complete OAuth sign-in. For manual setup, the MCP server URL below belongs in the connection settings; it is not a web page to open. Pasting this prompt alone does not establish a connection. Then check the connection with list_integrations. If I choose the demo, an active connection with demo: true is sufficient even if OTTO's overall state is not_connected. Use only its returned connection ID to show items with fewer than 10 units in stock, listing SKU and stock in ascending order. Label the answer as fictional sample data and do not change any data. If no active demo connection is available, help me choose the demo in Backlane; do not fall back to real shop data.`,
     "details": {
-      "checked": "Base instructions checked: 23 October 2026. Claude directory listing and connector instructions checked: 2 November 2026. Publicly accessible, no sign-in required.",
+      "checked": "Base instructions checked: 23 October 2026. Claude directory listing and connector instructions checked: 2 November 2026. Demo entry checked against the app: 7 December 2026. Publicly accessible, no sign-in required.",
       "guidanceTitle": "Guidance for AI assistants",
       "prerequisitesTitle": "Prerequisites",
-      "prerequisites": "You need a Backlane account and access to the seller account you want to connect. Your AI client must support remote MCP with OAuth. Enter credentials in the relevant sign-in or connection dialog, not in chat.",
+      "prerequisites": "The OTTO demo shop lets you try Backlane without your own OTTO credentials. It contains fictional sample data. You need a Backlane account and an AI client that supports remote MCP with OAuth. Access to a seller account is only required when you want to use your own marketplace data. Enter credentials in the relevant sign-in or connection dialog, not in chat.",
       "connectionTitle": "Connection details",
       "endpointNote": "Transport: Streamable HTTP. Authentication: OAuth. The MCP server URL is a technical endpoint for client configuration. A 401 when opening it in a browser without signing in is expected and is not a connection test.",
       "stepsTitle": "Setup",
       "docsLabel": "Official instructions",
       "verifyTitle": "Check the connection",
       "verifyPrompt": "Which marketplaces have I connected to Backlane?",
-      "verifyText": "Ask your AI assistant to call Backlane's list_integrations tool. A successful tool call confirms the MCP connection. An empty connection list means a marketplace still needs connecting; it is not an MCP connection failure.",
+      "verifyText": "Ask your AI assistant to call Backlane's list_integrations tool. A successful tool call confirms the MCP connection. An active “Demo shop (sample data)” is sufficient for the demo. OTTO may still appear as not connected overall because no seller account of your own is connected. This does not prevent demo queries. If the demo connection is missing and you have not connected your own marketplace, choose “Try it with demo data first” in Backlane's setup wizard. An admin can reactivate an existing disabled demo connection. Check again afterwards. An empty connection list is not an MCP connection failure.",
       "troubleshootingTitle": "If something is missing",
       "troubleshooting": [
         "No Backlane tools in chat: Check that the plugin or connector is installed, signed in and enabled for this chat. Start a new chat if needed.",
         "Missing or expired sign-in: Restart OAuth sign-in in your AI client's connection settings. Do not replace it with a manually entered token.",
-        "A marketplace is missing: Check the active organisation and connection in Backlane. list_integrations provides setup or repair links. Fetch the list again after setup.",
+        "The demo shop is missing: Check the active organisation in Backlane. If you have not connected your own marketplace, choose “Try it with demo data first” in the setup wizard. An admin can reactivate an existing disabled demo connection. Connecting a production marketplace automatically disables the demo. Call list_integrations again afterwards; do not fall back to real shop data for a demo task.",
+        "Your own marketplace is missing: Check the active organisation and connection in Backlane. list_integrations provides setup or repair links. Demo queries do not require your own seller account. Fetch the list again after setup.",
         "Menu items are missing: Check the provider's official instructions and workspace permissions. Ask about the interface actually shown instead of inventing menu paths."
       ],
       "nextTitle": "After setup",
@@ -320,6 +327,11 @@ export const setupContent = {
           "title": "Check your connections",
           "prompt": "Which marketplaces have I connected to Backlane?",
           "result": "Your active connections and guidance if anything is missing."
+        },
+        {
+          "title": "Try an OTTO demo stock check",
+          "prompt": "Which items in the OTTO demo shop have fewer than 10 units in stock? Show SKU and stock in ascending order. Use only the active demo connection, label all results as fictional sample data and do not change any data.",
+          "result": "A stock overview from the demo shop, labelled as fictional sample data. No real shop data is used. If no active demo connection is available, the assistant helps you select it first."
         },
         {
           "title": "Review open orders",
