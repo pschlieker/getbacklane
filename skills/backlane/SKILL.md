@@ -28,8 +28,14 @@ When the user asks "is Backlane working?" or similar, or before the first
 marketplace task in a session:
 
 1. Call `list_integrations` with `{}`.
-2. Tell the user which marketplaces are connected and which are not.
-3. For anything not connected, give the setup link from the result.
+2. Tell the user which marketplaces are connected and which are not. Identify
+   connections with `demo: true` as fictional sample data. An active demo shop
+   is usable even if OTTO's overall state is `not_connected`.
+3. Offer the OTTO demo shop for trying Backlane without OTTO credentials, or
+   give the setup links if the user wants to connect their own seller accounts.
+   For demo tasks, use only the active demo connection ID from the result and
+   label the answer as fictional sample data. If it is missing or inactive,
+   help select the demo in Backlane; never fall back to real shop data.
 
 That's it. If this works, the connection is healthy.
 

@@ -23,4 +23,4 @@ Authentication: OAuth
 
 > Which marketplaces have I connected to Backlane?
 
-Ask your AI assistant to call Backlane's list_integrations tool. A successful tool call confirms the MCP connection. An empty connection list means a marketplace still needs connecting; it is not an MCP connection failure.
+Ask your AI assistant to call Backlane's list_integrations tool. A successful tool call confirms the MCP connection. An active “Demo shop (sample data)” is sufficient for the demo. OTTO may still appear as not connected overall because no seller account of your own is connected. This does not prevent demo queries. If the demo connection is missing and you have not connected your own marketplace, choose “Try it with demo data first” in Backlane's setup wizard. An admin can reactivate an existing disabled demo connection. Check again afterwards. An empty connection list is not an MCP connection failure.
