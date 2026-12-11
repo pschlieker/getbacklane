@@ -2,7 +2,7 @@
 
 # Connect Backlane as an MCP server.
 
-> Try Backlane with the OTTO demo shop and fictional sample data, without your own OTTO credentials. You need a Backlane account and a connected AI assistant. In Claude, select Backlane directly from the connector directory; connection details for other MCP clients are below.
+> Try Backlane with the OTTO demo shop and fictional sample data, without your own OTTO credentials. You need a Backlane account and a connected AI assistant. In Claude and ChatGPT, select Backlane directly from the directory; connection details for other MCP clients are below.
 
 Base instructions checked: 23 October 2026. Claude directory listing and connector instructions checked: 2 November 2026. Demo entry checked against the app: 7 December 2026. Publicly accessible, no sign-in required.
 
@@ -34,9 +34,10 @@ Transport: Streamable HTTP. Authentication: OAuth. The MCP server URL is a techn
 
 [ChatGPT](https://chatgpt.com/plugins)
 
-1. **Create an MCP plugin** — Open the plugin directory → Add → Add custom MCP server. Enter the connection details below. Advanced OAuth settings are discovered automatically. Review the notices and choose “Create as a plugin”.
-2. **Install & sign in** — Install Backlane from your personal plugins and complete sign-in with your Backlane account.
+1. **Open Backlane in the plugin directory** — Open the linked “Backlane” listing in ChatGPT's plugin directory, or search the directory for that name. This route does not require adding a custom MCP server or entering a server URL.
+2. **Install & sign in** — Install the plugin and complete sign-in with your Backlane account.
 3. **Select it in chat** — Start a new chat, select Backlane with @ and ask which marketplaces you have connected.
+4. **Alternative: custom MCP server** — Only if the listing is unavailable: open the plugin directory → Add → Add custom MCP server. Enter the connection details below; advanced OAuth settings are discovered automatically. Choose “Create as a plugin”, then install Backlane from your personal plugins.
 
 **Connection details**
 
@@ -177,7 +178,7 @@ Available product statuses and errors, with missing data explicitly identified.
 
 ## Guidance for AI assistants
 
-First ask which AI assistant I use, whether I already have a Backlane account and whether I want to try the OTTO demo shop or connect my own marketplace. Explicitly offer the demo shop with fictional sample data as a way to start without my own OTTO credentials. Guide me step by step: create an account or sign in and choose “Try it with demo data first” at the marketplace selection in the setup wizard. I only connect a seller account if I want to use my own data; never ask for credentials in chat. For Claude web or desktop, select the existing “backlane production” community connector by shopvibes in the Claude directory: https://claude.ai/directory/backlane-production. Guide me through adding it, signing in to Backlane and enabling it in chat. Use a custom Claude connector with a server URL only as an alternative if the listing is unavailable; respect workspace approvals. For Claude Code and other MCP clients, use their own instructions and complete OAuth sign-in. For manual setup, the MCP server URL below belongs in the connection settings; it is not a web page to open. Pasting this prompt alone does not establish a connection. Then check the connection with list_integrations. If I choose the demo, an active connection with demo: true is sufficient even if OTTO's overall state is not_connected. Use only its returned connection ID to show items with fewer than 10 units in stock, listing SKU and stock in ascending order. Label the answer as fictional sample data and do not change any data. If no active demo connection is available, help me choose the demo in Backlane; do not fall back to real shop data.
+First ask which AI assistant I use, whether I already have a Backlane account and whether I want to try the OTTO demo shop or connect my own marketplace. Explicitly offer the demo shop with fictional sample data as a way to start without my own OTTO credentials. Guide me step by step: create an account or sign in and choose “Try it with demo data first” at the marketplace selection in the setup wizard. I only connect a seller account if I want to use my own data; never ask for credentials in chat. For Claude web or desktop, select the existing “backlane production” community connector by shopvibes in the Claude directory: https://claude.ai/directory/backlane-production. Guide me through adding it, signing in to Backlane and enabling it in chat. Use a custom Claude connector with a server URL only as an alternative if the listing is unavailable; respect workspace approvals. For ChatGPT, install the Backlane plugin from ChatGPT's plugin directory (https://chatgpt.com/plugins) and sign in to Backlane; add a custom MCP server only if the listing is unavailable. For Claude Code and other MCP clients, use their own instructions and complete OAuth sign-in. For manual setup, the MCP server URL below belongs in the connection settings; it is not a web page to open. Pasting this prompt alone does not establish a connection. Then check the connection with list_integrations. If I choose the demo, an active connection with demo: true is sufficient even if OTTO's overall state is not_connected. Use only its returned connection ID to show items with fewer than 10 units in stock, listing SKU and stock in ascending order. Label the answer as fictional sample data and do not change any data. If no active demo connection is available, help me choose the demo in Backlane; do not fall back to real shop data.
 
 list_integrations shows connections and setup links. search explores the API specification of active connections. execute performs API calls and can change data. The read-only connection check is sufficient for setup.
 
