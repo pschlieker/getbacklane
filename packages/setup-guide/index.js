@@ -1,4 +1,4 @@
-import { setupContent, claudeDirectoryUrl } from './content.js';
+import { setupContent, claudeDirectoryUrl, chatgptPluginUrl } from './content.js';
 export { setupContent };
 
 export const defaults = {
@@ -9,7 +9,7 @@ export const defaults = {
 };
 
 const clients = [
-  { id: 'chatgpt', name: 'ChatGPT', logo: 'openai', docs: 'https://developers.openai.com/api/docs/guides/custom-mcp-server', setupLink: 'https://chatgpt.com/plugins' },
+  { id: 'chatgpt', name: 'ChatGPT', logo: 'openai', docs: 'https://developers.openai.com/api/docs/guides/custom-mcp-server', setupLink: chatgptPluginUrl },
   { id: 'claude', name: 'Claude', logo: 'claude', docs: 'https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp', setupLink: claudeDirectoryUrl },
   { id: 'claudeCode', name: 'Claude Code', logo: 'claude', docs: 'https://code.claude.com/docs/en/mcp' },
   { id: 'cursor', name: 'Cursor', logo: 'cursor', docs: 'https://cursor.com/docs/mcp' },

@@ -4,9 +4,10 @@
 
 [ChatGPT](https://chatgpt.com/plugins)
 
-1. **Create an MCP plugin** — Open the plugin directory → Add → Add custom MCP server. Enter the connection details below. Advanced OAuth settings are discovered automatically. Review the notices and choose “Create as a plugin”.
-2. **Install & sign in** — Install Backlane from your personal plugins and complete sign-in with your Backlane account.
+1. **Open Backlane in the plugin directory** — Open the linked “Backlane” listing in ChatGPT's plugin directory, or search the directory for that name. This route does not require adding a custom MCP server or entering a server URL.
+2. **Install & sign in** — Install the plugin and complete sign-in with your Backlane account.
 3. **Select it in chat** — Start a new chat, select Backlane with @ and ask which marketplaces you have connected.
+4. **Alternative: custom MCP server** — Only if the listing is unavailable: open the plugin directory → Add → Add custom MCP server. Enter the connection details below; advanced OAuth settings are discovered automatically. Choose “Create as a plugin”, then install Backlane from your personal plugins.
 
 **Connection details**
 

@@ -17,6 +17,13 @@ add the connector and sign in with your Backlane account. Enable it in chat and
 ask which marketplaces are connected. Workspace approval may be required.
 See [the Claude guide](docs/setup/claude.md) for the manual fallback.
 
+**ChatGPT** (plugin):
+
+Open Backlane in [ChatGPT's plugin directory](https://chatgpt.com/plugins),
+install the plugin and sign in with your Backlane account. Select Backlane with
+@ in a new chat. See [the ChatGPT guide](docs/setup/chatgpt.md) for the manual
+fallback.
+
 **Claude Code** (plugin with skills):
 
 ```bash
